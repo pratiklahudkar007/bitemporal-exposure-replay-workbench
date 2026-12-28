@@ -1,0 +1,295 @@
+{
+  "seed": 5229,
+  "accounts": 180,
+  "revisions": 2310,
+  "default_day": 45,
+  "final": 100,
+  "default": {
+    "accounts": 180,
+    "as_known": {
+      "REVIEW_BREACH": 65,
+      "WITHIN_LIMIT": 115
+    },
+    "restated": {
+      "REVIEW_BREACH": 66,
+      "WITHIN_LIMIT": 114
+    },
+    "latest_overwrite": {
+      "WITHIN_LIMIT": 123,
+      "REVIEW_BREACH": 57
+    },
+    "restated_status_changes": 23,
+    "overwrite_status_changes": 62,
+    "restated_future_record_accounts": 101,
+    "overwrite_future_effective_accounts": 180,
+    "state_transitions": [
+      {
+        "before": "REVIEW_BREACH",
+        "after": "REVIEW_BREACH",
+        "count": 54
+      },
+      {
+        "before": "REVIEW_BREACH",
+        "after": "WITHIN_LIMIT",
+        "count": 11
+      },
+      {
+        "before": "WITHIN_LIMIT",
+        "after": "REVIEW_BREACH",
+        "count": 12
+      },
+      {
+        "before": "WITHIN_LIMIT",
+        "after": "WITHIN_LIMIT",
+        "count": 103
+      }
+    ],
+    "complete_both": 180,
+    "headroom_change_accounts": 101,
+    "signed_headroom_change": 664140,
+    "absolute_headroom_change": 2202256
+  },
+  "by_day": [
+    {
+      "day": 10,
+      "accounts": 180,
+      "as_known": {
+        "REVIEW_BREACH": 60,
+        "WITHIN_LIMIT": 108,
+        "INCOMPLETE": 12
+      },
+      "restated": {
+        "REVIEW_BREACH": 62,
+        "WITHIN_LIMIT": 118
+      },
+      "latest_overwrite": {
+        "WITHIN_LIMIT": 123,
+        "REVIEW_BREACH": 57
+      },
+      "restated_status_changes": 21,
+      "overwrite_status_changes": 57,
+      "restated_future_record_accounts": 66,
+      "overwrite_future_effective_accounts": 180,
+      "state_transitions": [
+        {
+          "before": "INCOMPLETE",
+          "after": "REVIEW_BREACH",
+          "count": 5
+        },
+        {
+          "before": "INCOMPLETE",
+          "after": "WITHIN_LIMIT",
+          "count": 7
+        },
+        {
+          "before": "REVIEW_BREACH",
+          "after": "REVIEW_BREACH",
+          "count": 54
+        },
+        {
+          "before": "REVIEW_BREACH",
+          "after": "WITHIN_LIMIT",
+          "count": 6
+        },
+        {
+          "before": "WITHIN_LIMIT",
+          "after": "REVIEW_BREACH",
+          "count": 3
+        },
+        {
+          "before": "WITHIN_LIMIT",
+          "after": "WITHIN_LIMIT",
+          "count": 105
+        }
+      ],
+      "complete_both": 168,
+      "headroom_change_accounts": 54,
+      "signed_headroom_change": -111552,
+      "absolute_headroom_change": 1070996
+    },
+    {
+      "day": 25,
+      "accounts": 180,
+      "as_known": {
+        "REVIEW_BREACH": 65,
+        "WITHIN_LIMIT": 115
+      },
+      "restated": {
+        "REVIEW_BREACH": 70,
+        "WITHIN_LIMIT": 110
+      },
+      "latest_overwrite": {
+        "WITHIN_LIMIT": 123,
+        "REVIEW_BREACH": 57
+      },
+      "restated_status_changes": 19,
+      "overwrite_status_changes": 70,
+      "restated_future_record_accounts": 109,
+      "overwrite_future_effective_accounts": 180,
+      "state_transitions": [
+        {
+          "before": "REVIEW_BREACH",
+          "after": "REVIEW_BREACH",
+          "count": 58
+        },
+        {
+          "before": "REVIEW_BREACH",
+          "after": "WITHIN_LIMIT",
+          "count": 7
+        },
+        {
+          "before": "WITHIN_LIMIT",
+          "after": "REVIEW_BREACH",
+          "count": 12
+        },
+        {
+          "before": "WITHIN_LIMIT",
+          "after": "WITHIN_LIMIT",
+          "count": 103
+        }
+      ],
+      "complete_both": 180,
+      "headroom_change_accounts": 109,
+      "signed_headroom_change": 100455,
+      "absolute_headroom_change": 2257587
+    },
+    {
+      "day": 45,
+      "accounts": 180,
+      "as_known": {
+        "REVIEW_BREACH": 65,
+        "WITHIN_LIMIT": 115
+      },
+      "restated": {
+        "REVIEW_BREACH": 66,
+        "WITHIN_LIMIT": 114
+      },
+      "latest_overwrite": {
+        "WITHIN_LIMIT": 123,
+        "REVIEW_BREACH": 57
+      },
+      "restated_status_changes": 23,
+      "overwrite_status_changes": 62,
+      "restated_future_record_accounts": 101,
+      "overwrite_future_effective_accounts": 180,
+      "state_transitions": [
+        {
+          "before": "REVIEW_BREACH",
+          "after": "REVIEW_BREACH",
+          "count": 54
+        },
+        {
+          "before": "REVIEW_BREACH",
+          "after": "WITHIN_LIMIT",
+          "count": 11
+        },
+        {
+          "before": "WITHIN_LIMIT",
+          "after": "REVIEW_BREACH",
+          "count": 12
+        },
+        {
+          "before": "WITHIN_LIMIT",
+          "after": "WITHIN_LIMIT",
+          "count": 103
+        }
+      ],
+      "complete_both": 180,
+      "headroom_change_accounts": 101,
+      "signed_headroom_change": 664140,
+      "absolute_headroom_change": 2202256
+    },
+    {
+      "day": 65,
+      "accounts": 180,
+      "as_known": {
+        "REVIEW_BREACH": 68,
+        "WITHIN_LIMIT": 112
+      },
+      "restated": {
+        "REVIEW_BREACH": 64,
+        "WITHIN_LIMIT": 116
+      },
+      "latest_overwrite": {
+        "WITHIN_LIMIT": 123,
+        "REVIEW_BREACH": 57
+      },
+      "restated_status_changes": 20,
+      "overwrite_status_changes": 53,
+      "restated_future_record_accounts": 110,
+      "overwrite_future_effective_accounts": 180,
+      "state_transitions": [
+        {
+          "before": "REVIEW_BREACH",
+          "after": "REVIEW_BREACH",
+          "count": 56
+        },
+        {
+          "before": "REVIEW_BREACH",
+          "after": "WITHIN_LIMIT",
+          "count": 12
+        },
+        {
+          "before": "WITHIN_LIMIT",
+          "after": "REVIEW_BREACH",
+          "count": 8
+        },
+        {
+          "before": "WITHIN_LIMIT",
+          "after": "WITHIN_LIMIT",
+          "count": 104
+        }
+      ],
+      "complete_both": 180,
+      "headroom_change_accounts": 110,
+      "signed_headroom_change": 474491,
+      "absolute_headroom_change": 2591787
+    },
+    {
+      "day": 85,
+      "accounts": 180,
+      "as_known": {
+        "WITHIN_LIMIT": 122,
+        "REVIEW_BREACH": 58
+      },
+      "restated": {
+        "WITHIN_LIMIT": 123,
+        "REVIEW_BREACH": 57
+      },
+      "latest_overwrite": {
+        "WITHIN_LIMIT": 123,
+        "REVIEW_BREACH": 57
+      },
+      "restated_status_changes": 23,
+      "overwrite_status_changes": 23,
+      "restated_future_record_accounts": 110,
+      "overwrite_future_effective_accounts": 0,
+      "state_transitions": [
+        {
+          "before": "REVIEW_BREACH",
+          "after": "REVIEW_BREACH",
+          "count": 46
+        },
+        {
+          "before": "REVIEW_BREACH",
+          "after": "WITHIN_LIMIT",
+          "count": 12
+        },
+        {
+          "before": "WITHIN_LIMIT",
+          "after": "REVIEW_BREACH",
+          "count": 11
+        },
+        {
+          "before": "WITHIN_LIMIT",
+          "after": "WITHIN_LIMIT",
+          "count": 111
+        }
+      ],
+      "complete_both": 180,
+      "headroom_change_accounts": 110,
+      "signed_headroom_change": -111616,
+      "absolute_headroom_change": 2530152
+    }
+  ]
+}
